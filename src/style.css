@@ -29,7 +29,9 @@ body{width:100%;max-width:100%}
 .elementor-widget-html{width:100%}
 .elementor-image-carousel{position:relative;width:100%;max-width:100%;overflow:hidden}
 .carousel-track{display:flex;align-items:center;gap:var(--carousel-gap,12px);width:max-content;max-width:none;will-change:transform;animation:elementorCarousel var(--carousel-duration,45s) linear infinite}
+.carousel-track .swiper-slide{display:flex;flex:0 0 auto;align-items:center;width:auto;max-width:none}
 .carousel-track img{display:block;flex:0 0 auto;height:220px;width:auto;max-width:none;object-fit:cover}
+.carousel-track.carousel-reverse{animation-direction:reverse}
 .elementor-image-carousel.pause-on-hover:hover .carousel-track{animation-play-state:paused}
 @keyframes elementorCarousel{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .elementor-widget-nested-accordion{width:100%}
@@ -119,7 +121,7 @@ body::-webkit-scrollbar-thumb{background:#fff;border:3px solid #000;border-radiu
  [style*="--e-mobile-icon-size"]{width:var(--e-mobile-icon-size)!important}
  .elementor-hidden-mobile{display:none!important}
  .elementor-widget-video{max-width:100%}
- .carousel-track img{height:150px}
+ .carousel-track{gap:var(--e-mobile-carousel-gap,var(--carousel-gap,5px))}\n .carousel-track img{height:150px}
  .elementor-button{max-width:100%}
  .elementor-background-video-container{display:block}
 }
