@@ -126,3 +126,41 @@ body::-webkit-scrollbar-thumb{background:#fff;border:3px solid #000;border-radiu
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+/* Elementor responsive visibility: respect each device breakpoint independently. */
+@media (max-width:767px) {
+  .elementor-hidden-mobile { display:none!important; }
+  .elementor-hidden-tablet,.elementor-hidden-desktop,.elementor-hidden-laptop,.elementor-hidden-widescreen { display:initial!important; }
+  [style*="--e-mobile-font-size"] { font-size:var(--e-mobile-font-size)!important; }
+  [style*="--e-mobile-line-height"] { line-height:var(--e-mobile-line-height)!important; }
+  [style*="--e-mobile-letter-spacing"] { letter-spacing:var(--e-mobile-letter-spacing)!important; }
+}
+@media (min-width:768px) and (max-width:1024px) {
+  .elementor-hidden-tablet { display:none!important; }
+  .elementor-hidden-mobile,.elementor-hidden-desktop,.elementor-hidden-laptop,.elementor-hidden-widescreen { display:initial!important; }
+  [style*="--e-tablet-font-size"] { font-size:var(--e-tablet-font-size)!important; }
+  [style*="--e-tablet-line-height"] { line-height:var(--e-tablet-line-height)!important; }
+  [style*="--e-tablet-letter-spacing"] { letter-spacing:var(--e-tablet-letter-spacing)!important; }
+}
+@media (min-width:1025px) and (max-width:1440px) {
+  .elementor-hidden-desktop,.elementor-hidden-laptop { display:none!important; }
+  .elementor-hidden-mobile,.elementor-hidden-tablet,.elementor-hidden-widescreen { display:initial!important; }
+  [style*="--e-laptop-font-size"] { font-size:var(--e-laptop-font-size)!important; }
+  [style*="--e-laptop-line-height"] { line-height:var(--e-laptop-line-height)!important; }
+  [style*="--e-laptop-letter-spacing"] { letter-spacing:var(--e-laptop-letter-spacing)!important; }
+}
+@media (min-width:1441px) {
+  .elementor-hidden-desktop,.elementor-hidden-widescreen { display:none!important; }
+  .elementor-hidden-mobile,.elementor-hidden-tablet,.elementor-hidden-laptop { display:initial!important; }
+  [style*="--e-wide-font-size"] { font-size:var(--e-wide-font-size)!important; }
+  [style*="--e-wide-line-height"] { line-height:var(--e-wide-line-height)!important; }
+  [style*="--e-wide-letter-spacing"] { letter-spacing:var(--e-wide-letter-spacing)!important; }
+}
+
+/* Keep Elementor widgets from shrinking or clipping positioned artwork. */
+.elementor-widget-image { max-width:100%; }
+.elementor-widget-image img { height:auto; }
+.elementor-widget-html { position:relative; min-width:0; }
+.elementor-button-content-wrapper { white-space:normal; }
+.elementor-heading-title { overflow-wrap:normal; }
