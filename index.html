@@ -1,1 +1,989 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#0C0911"><title>Snap — Página original</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"></head><body><div id="app"><div class="loading">Carregando página…</div></div><script type="module" src="/src/main.js"></script></body></html>
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><meta name="theme-color" content="#0C0911"><title>snap</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/src/style.css"><style>::selection{
+    background: #ffffff20
+}
+
+html, body{ overflow-x: hidden !important; }
+
+p:last-child{
+    margin-bottom:0px;
+}
+
+body::-webkit-scrollbar {
+  width: 12px;               /* width of the entire scrollbar */
+}
+
+body::-webkit-scrollbar-track {
+  background: #000000;        /* color of the tracking area */
+}
+
+body::-webkit-scrollbar-thumb {
+  background-image: linear-gradient(0deg, white, white);
+  /* color of the scroll thumb */
+  border-radius: 20px;       /* roundness of the scroll thumb */
+  border: 3px solid #000000;  /* creates padding around scroll thumb */
+}
+
+.title2{
+    background: var(--texto, linear-gradient(81deg, #FFF 25.49%, #939DB8 100%));
+background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+padding-bottom: 10px;
+}
+
+.elementor::before{
+    content: "";
+    background: transparent;
+    border-right: solid 1px #ffffff15;
+    border-left: solid 1px #ffffff15;
+    width: 1280px;
+    height: 100vw;
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translatex(-50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.imgs:hover{
+    transform: scale(1.02) !important;
+}</style></head><body><main class="elementor elementor-page elementor-page-forja" style="background:#0C0911"><section class="elementor-element e-con e-flex elementor-container has-background-overlay elementor-element-8e23a23 " data-element-id="8e23a23" data-id="8e23a23" style="min-height:1000px;flex-direction:column;justify-content:flex-start;align-items:center;gap:30px;padding:147px 0px 0px 0px;--e-mobile-gap:20px;--e-mobile-gap:20px;;display:flex;flex-direction:column;align-items:center"><video class="elementor-background-video-container" src="https://dsgnrafa.com/wp-content/uploads/2025/10/95556d78-2d52-4463-9f86-eadd0de79311-video.mp4" autoplay muted loop playsinline aria-hidden="true"></video><div class="elementor-element elementor-widget elementor-widget-image elementor-element-47dc82b4 " data-element-id="47dc82b4" data-id="47dc82b4" style="z-index:2;width:339px;align-self:center;--e-mobile-width:166px;"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Logo-1.svg" alt="" loading="lazy" decoding="async"><style>.elementor-element[data-element-id="47dc82b4"]{
+    opacity: 0;
+    filter: blur(7px);
+    transform: translate(0px, 80px);
+    animation: showFromBottom 0.5s 1.3s ease forwards;
+}
+
+/* Keyframe que anima de "scroll-bottom" para o estado final */
+@keyframes showFromBottom {
+    from {
+        opacity: 0;
+        filter: blur(7px);
+        transform: translate(0px, 80px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translate(0, 0);
+    }
+}</style></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-59df8d8f title" data-element-id="59df8d8f" data-id="59df8d8f" style="z-index:2;width:674px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:54px;font-weight:700;--e-mobile-width:328px;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:54px;font-weight:700">Implemente páginas Wordpress em minutos, não em horas. </h2><style>.title .elementor-heading-title{
+    background: linear-gradient(-45deg, #FFFFFF, #939DB8,#FFFFFF, #FFFFFF, #939DB8, #FFFFFF); /*mude as cores do degradê do botão aqui*/
+    background-size: 800% 400%;
+    transition: all .5s;
+    background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+    animation: gradient 8s infinite cubic-bezier(.62, .28, .23, .99) both;
+    padding-bottom: 5px;
+}
+
+@keyframes gradient {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+
+
+.elementor-element[data-element-id="59df8d8f"]{
+    opacity: 0;
+    filter: blur(7px);
+    transform: translate(0px, 80px);
+    animation: showFromBottom 0.5s ease forwards;
+}
+
+/* Keyframe que anima de "scroll-bottom" para o estado final */
+@keyframes showFromBottom {
+    from {
+        opacity: 0;
+        filter: blur(7px);
+        transform: translate(0px, 80px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translate(0, 0);
+    }
+}</style></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-46a1f2b6 " data-element-id="46a1f2b6" data-id="46a1f2b6" style="z-index:2;width:516px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Roboto&quot;,sans-serif;font-size:21px;font-weight:400;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Com o SnapPages, você copia e cola páginas inteiras, 100% responsivas e otimizadas, direto no Elementor Sem Figma, sem wireframe, sem ajuste de celular </p><style>.elementor-element[data-element-id="46a1f2b6"]{
+    opacity: 0;
+    filter: blur(7px);
+    transform: translate(0px, 80px);
+    animation: showFromBottom 0.5s 0.5s ease forwards;
+}
+
+/* Keyframe que anima de "scroll-bottom" para o estado final */
+@keyframes showFromBottom {
+    from {
+        opacity: 0;
+        filter: blur(7px);
+        transform: translate(0px, 80px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translate(0, 0);
+    }
+}</style></div><section class="elementor-element e-con e-flex elementor-container elementor-element-63b882f0 " data-element-id="63b882f0" data-id="63b882f0" style="z-index:2;flex-direction:row;justify-content:center;align-items:center;padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:row;align-items:center"><div class="elementor-element elementor-widget elementor-widget-button elementor-element-3ef577d7 bt" data-element-id="3ef577d7" data-id="3ef577d7" style="font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700;border-radius:900px 900px 900px 900px"><a class="elementor-button elementor-button-link" href="#" style="border-radius:900px 900px 900px 900px;padding:20px 60px 20px 60px;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700"><span class="elementor-button-content-wrapper"><img class="elementor-button-icon" src="https://dsgnrafa.com/wp-content/uploads/2025/10/Vector.svg" alt=""><span class="elementor-button-text">Comece Agora </span></span></a><style>.elementor-button {
+    position: relative;
+    background: linear-gradient(90deg, #9C4EFF, #492781) !important;
+    border-radius: 2000px;
+    --left: 0%; /* Definir a variável inicialmente */
+}
+
+.elementor-button:hover {
+    box-shadow: 0px 0px 40px 0px #492781 !important;
+    
+}
+
+.elementor-button:hover .elementor-button-icon{
+
+    animation: seta 0.4s ease infinite
+    
+}
+
+.elementor-button-icon{
+    font-size: 20px;
+    animation: seta 1.2s ease infinite
+}
+
+@keyframes seta{
+    0%, 100%{
+        transform: translatex(10px);
+    }
+    50%{
+        transform: translatex(5px);
+    }
+}
+
+
+.elementor-button-text {
+    text-shadow: 1px 1px 10px rgba(0, 0, 0, 0.2);  /* Aplica a sombra no texto */
+}
+
+
+
+.elementor-button::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    z-index: 99;
+    width: calc(100% + 12px);
+    height: calc(100% + 12px);
+    border-radius: inherit;
+    border: solid 1px #FFBEF9;
+    opacity: 50%;
+    transition: 0.5s ease;
+}
+
+.elementor-button:hover::before {
+    transition: 0.5s ease;
+    opacity: 0%;
+    background: #ffffff40
+}
+
+.elementor-button::after {
+    content: "";
+    z-index: 9999;
+    position: absolute;
+    top: 50%;
+    transform: translate(0%, -50%);
+    left: var(--left, 0%);
+    background: #9C4EFF80;
+    width: 15%;
+    height: 80%;
+    filter: blur(15px);
+    opacity: 70%;
+    mix-blend-mode: screen;
+    /* Remova a transição */
+    transition: none;
+}
+
+
+
+
+.elementor-element[data-element-id="3ef577d7"]{
+    opacity: 0;
+    filter: blur(7px);
+    transform: translate(0px, 80px);
+    animation: showFromBottom 0.5s 0.7s ease forwards;
+}
+
+/* Keyframe que anima de "scroll-bottom" para o estado final */
+@keyframes showFromBottom {
+    from {
+        opacity: 0;
+        filter: blur(7px);
+        transform: translate(0px, 80px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translate(0, 0);
+    }
+}</style></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-45b94f06 " data-element-id="45b94f06" data-id="45b94f06" style="width:516px;align-self:center;text-align:left;color:#FFFFFF;font-family:&quot;Roboto&quot;,sans-serif;font-size:16px;font-weight:400"><p>7 Dias Grátis Sem Riscos </p><style>.elementor-element[data-element-id="45b94f06"]{
+    margin-left: 40px;
+}
+
+.elementor-element[data-element-id="45b94f06"]::before{
+    content: "";
+    background: #BD95FF;
+    width: 17px;
+    height: 17px;
+    position: absolute;
+    top: 50%;
+    left: -30px;
+    transform: translatey(-50%);
+    border-radius: 200px;
+    box-shadow: 0px 0px 20px 02px #BD95FF;
+    animation: circle 2s ease infinite
+}
+
+@keyframes circle{
+    0%, 100%{
+        box-shadow: 0px 0px 20px 02px #BD95FF;
+    }
+    50%{
+        box-shadow: 0px 0px 0px 0px #BD95FF;
+    }
+}
+
+.elementor-element[data-element-id="45b94f06"]::after{
+    content: "";
+    background: transparent;
+    border: solid 1.5px #BD95FF;
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top: 50%;
+    left: -34px;
+    transform: translatey(-50%);
+    border-radius: 200px;
+    
+}
+
+.elementor-element[data-element-id="45b94f06"]{
+    opacity: 0;
+    filter: blur(7px);
+    transform: translate(0px, 80px);
+    animation: showFromBottom 0.5s 1s ease forwards;
+}
+
+/* Keyframe que anima de "scroll-bottom" para o estado final */
+@keyframes showFromBottom {
+    from {
+        opacity: 0;
+        filter: blur(7px);
+        transform: translate(0px, 80px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(0);
+        transform: translate(0, 0);
+    }
+}</style></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-3f85a61b " data-element-id="3f85a61b" data-id="3f85a61b" style="z-index:2;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-68fb9215 imgs" data-element-id="68fb9215" data-id="68fb9215"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478156.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-76937c52 imgs" data-element-id="76937c52" data-id="76937c52" style="z-index:2;width:1000px;margin:-242px -208px -221px 124px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478154.png" alt="" loading="lazy" decoding="async" style="width:100%"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-5387abe imgs" data-element-id="5387abe" data-id="5387abe"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478155.png" alt="" loading="lazy" decoding="async"></div><style>.elementor-element[data-element-id="3f85a61b"]{
+    position: absolute;
+    top: 50%;
+    left: -10%;
+    width: 550px;
+    transform: translatey(-50%);
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-468e9df5 " data-element-id="468e9df5" data-id="468e9df5" style="z-index:2;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-4004dc65 imgs" data-element-id="4004dc65" data-id="4004dc65"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478153.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-a3a884c imgs" data-element-id="a3a884c" data-id="a3a884c" style="z-index:2;width:1000px;margin:-242px 208px -221px -124px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/1.png" alt="" loading="lazy" decoding="async" style="width:100%"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-7fe38f72 imgs" data-element-id="7fe38f72" data-id="7fe38f72"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478151.png" alt="" loading="lazy" decoding="async"></div><style>.elementor-element[data-element-id="468e9df5"]{
+    position: absolute;
+    top: 50%;
+    right: -10%;
+    width: 550px;
+    transform: translatey(-50%);
+}</style></section><style>.elementor-element[data-element-id="8e23a23"]::after{
+    content: "";
+    background: linear-gradient(0deg,  #0C0911, transparent);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 0;
+}</style><style>.elementor-element[data-element-id="8e23a23"]{--elementor-overlay-color:#0C0911;--elementor-overlay-opacity:0.8}</style></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-6f541faf " data-element-id="6f541faf" data-id="6f541faf" style="flex-direction:column;padding:0px 0px 100px 0px;--e-mobile-padding:0px 20px 50px 20px;--e-mobile-padding:0px 20px 50px 20px;;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-video elementor-element-5d6dcab2 video" data-element-id="5d6dcab2" data-id="5d6dcab2" style="margin:-195px 0px 0px 0px;width:1000px;align-self:center;border-style:solid;border-width:1px 1px 1px 1px;border-color:#715999;border-radius:30px 30px 30px 30px;--e-mobile-padding:0px 0px 0px 0px;--e-mobile-padding:0px 0px 0px 0px;"><iframe src="https://www.youtube-nocookie.com/embed/XHOmBV4js_E" title="Vídeo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><section class="elementor-element e-con e-flex elementor-container elementor-element-6384c232 " data-element-id="6384c232" data-id="6384c232" style="flex-direction:row;justify-content:space-between;align-items:center;padding:0px 0px 0px 0px;margin:70px 0px 0px 0px;--e-mobile-justify-content:center;--e-mobile-justify-content:center;;display:flex;flex-direction:row;align-items:center"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-42c06fe0 title2" data-element-id="42c06fe0" data-id="42c06fe0" style="width:551px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700;--e-mobile-width:308px;--e-mobile-text-align:center;--e-mobile-font-size:28px;--e-mobile-text-align:center;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700">Isso aqui parece bruxaria, mas é só SnapPages em ação </h2></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-493215b title2" data-element-id="493215b" data-id="493215b" style="width:193px;align-self:center;text-align:right;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:30px;font-weight:700;--e-mobile-width:135px;--e-mobile-font-size:20px;--e-mobile-font-size:20px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:30px;font-weight:700">Teste 7 Dias Sem Riscos </h2></div><div class="elementor-element elementor-widget elementor-widget-icon elementor-element-73914443 " data-element-id="73914443" data-id="73914443" style="margin:0px 0px 0px -104px;--e-mobile-margin:0px 0px 0px 0px;--e-mobile-margin:0px 0px 0px 0px;"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/selo-garantia-1.svg" alt="" style="width:138px"><style>.elementor-icon svg #circulo{
+  /* faz o origin ser o centro do próprio bounding box do grupo */
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: giro-circulo22 12s linear infinite;
+}
+
+@keyframes giro-circulo22{
+  to { transform: rotate(360deg); }
+}
+
+
+#texto{
+  /* faz o origin ser o centro do próprio bounding box do grupo */
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: giro-circulo2 6s linear infinite;
+}
+
+@keyframes giro-circulo2{
+  to { transform: rotate(-360deg); }
+}
+</style></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-45444ca6 " data-element-id="45444ca6" data-id="45444ca6" style="flex-direction:row;justify-content:center;align-items:center;padding:0px 0px 0px 0px;margin:0px 0px 0px 0px;display:flex;flex-direction:row;align-items:center"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-53406f7d " data-element-id="53406f7d" data-id="53406f7d"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Vector-260-scaled.png" alt="" loading="lazy" decoding="async"><style>.elementor-element[data-element-id="53406f7d"]{
+    opacity: 50%;
+}</style></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-54b86e44 " data-element-id="54b86e44" data-id="54b86e44" style="margin:0px 202px 0px -268px;width:39px;align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478142.png" alt="" loading="lazy" decoding="async"></div></section></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-68551cca " data-element-id="68551cca" data-id="68551cca" style="min-height:0px;flex-direction:column;justify-content:flex-start;align-items:center;padding:40px 0px 0px 0px;display:flex;flex-direction:column;align-items:center"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-51ee76d2 texto" data-element-id="51ee76d2" data-id="51ee76d2" style="margin:0px 0px 50px 0px;width:1000px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:91px;font-weight:700;--e-mobile-width:343px;--e-mobile-font-size:32px;--e-mobile-font-size:32px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:91px;font-weight:700"><span class="selecionado">Depois do SnapPages você nunca mais será o mesmo. </span></h2></div><div class="elementor-element elementor-widget elementor-widget-html elementor-element-25cc9639 " data-element-id="25cc9639" data-id="25cc9639">
+
+
+
+
+
+<style>.selecionado {
+    background: linear-gradient(to right, #ffffff30 50%, #ffffff 50%);
+    background-size: 200%;
+    background-position: var(--bg-position, 0);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "Plus Jakarta Sans", Sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.video {
+    transform-origin: bottom;
+    transform: perspective(1000px) rotateX(20deg) !important; /* Inicialmente fechada com perspectiva */
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  
+  .video-ativoo {
+    transform-origin: bottom;
+    transform: perspective(1000px) rotateX(0deg) !important; /* Inicialmente fechada com perspectiva */
+    transition: transform 0.5s ease-in-out;
+  }
+  </style></div><div class="elementor-element elementor-widget elementor-widget-icon elementor-element-949de41 " data-element-id="949de41" data-id="949de41"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/1Group-1707478150.svg" alt="" style="width:113px"><style>#setaa{
+      animation: seta2 2.5s ease infinite
+}
+
+@keyframes seta2{
+    0%, 100%{
+        transform: translatey(0px);
+    }
+    50%{
+        transform: translatey(50px);
+    }
+}</style></div><style>.elementor-element[data-element-id="68551cca"]::before{
+    content: "";
+    background-color: #CAB6EC20;
+    width: 500px;
+    height: 500px;
+    border-radius: 2000px;
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    transform: translatex(-50%);
+    mix-blend-mode: screen;
+    filter: blur(90px)
+}</style></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-5242ee76 container" data-element-id="5242ee76" data-id="5242ee76" style="flex-direction:column;display:flex;flex-direction:column;align-items:stretch"><section class="elementor-element e-con e-flex elementor-container elementor-element-5e161f32 blocos" data-element-id="5e161f32" data-id="5e161f32" style="flex-direction:row;justify-content:center;align-items:center;padding:20px 20px 20px 40px;width:100%;--e-mobile-padding:30px 30px 30px 30px;--e-mobile-padding:30px 30px 30px 30px;;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-345f4c93 " data-element-id="345f4c93" data-id="345f4c93" style="width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-45f1dc8a " data-element-id="45f1dc8a" data-id="45f1dc8a" style="margin:0px 0px 0px 0px;width:1000px;align-self:center;text-align:left;color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700">Mais de 500 componentes prontos e editáveis </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-6f860274 " data-element-id="6f860274" data-id="6f860274" style="width:366px;align-self:flex-start;text-align:left;color:#000000;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:23px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-2d8499f7 " data-element-id="2d8499f7" data-id="2d8499f7" style="padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-56e4fa47 " data-element-id="56e4fa47" data-id="56e4fa47" style="border-radius:20px 20px 20px 20px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40724.png" alt="" loading="lazy" decoding="async" style="border-radius:20px 20px 20px 20px"></div></section></section><section class="elementor-element e-con e-flex elementor-container elementor-element-6e94594 blocos" data-element-id="6e94594" data-id="6e94594" style="flex-direction:row;justify-content:center;align-items:center;padding:20px 20px 20px 40px;width:100%;--e-mobile-padding:30px 30px 30px 30px;--e-mobile-padding:30px 30px 30px 30px;;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-27ba334b " data-element-id="27ba334b" data-id="27ba334b" style="width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-4f4ca88e " data-element-id="4f4ca88e" data-id="4f4ca88e" style="margin:0px 0px 0px 0px;width:1000px;align-self:center;text-align:left;color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700">SnapBuilder IA páginas completas em 1 clique </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-75c929d6 " data-element-id="75c929d6" data-id="75c929d6" style="width:366px;align-self:flex-start;text-align:left;color:#000000;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:23px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-1658a5b8 " data-element-id="1658a5b8" data-id="1658a5b8" style="padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-4380061e " data-element-id="4380061e" data-id="4380061e" style="border-radius:20px 20px 20px 20px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/unnamed-file.png" alt="" loading="lazy" decoding="async" style="border-radius:20px 20px 20px 20px"></div></section><style>.blocos{
+    border-radius: 20px;
+    background: linear-gradient(-90deg, #AC9CBE, #F7F8FA) !important
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-60ac6533 blocos" data-element-id="60ac6533" data-id="60ac6533" style="flex-direction:row;justify-content:center;align-items:center;padding:20px 20px 20px 40px;width:100%;--e-mobile-padding:30px 30px 30px 30px;--e-mobile-padding:30px 30px 30px 30px;;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-1df59d49 " data-element-id="1df59d49" data-id="1df59d49" style="width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-71193778 " data-element-id="71193778" data-id="71193778" style="margin:0px 0px 0px 0px;width:1000px;align-self:center;text-align:left;color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700">Templates novos toda semana </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-5bda1d91 " data-element-id="5bda1d91" data-id="5bda1d91" style="width:366px;align-self:flex-start;text-align:left;color:#000000;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:23px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-73b59605 " data-element-id="73b59605" data-id="73b59605" style="padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-38291a05 " data-element-id="38291a05" data-id="38291a05" style="border-radius:20px 20px 20px 20px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40724-1.png" alt="" loading="lazy" decoding="async" style="border-radius:20px 20px 20px 20px"></div></section><style>.blocos{
+    border-radius: 20px;
+    background: linear-gradient(-90deg, #AC9CBE, #F7F8FA) !important
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-2f97009 blocos" data-element-id="2f97009" data-id="2f97009" style="flex-direction:row;justify-content:center;align-items:center;padding:20px 20px 20px 40px;width:100%;--e-mobile-padding:30px 30px 30px 30px;--e-mobile-padding:30px 30px 30px 30px;;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-293bb6e6 " data-element-id="293bb6e6" data-id="293bb6e6" style="width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-296caf97 " data-element-id="296caf97" data-id="296caf97" style="margin:0px 0px 0px 0px;width:1000px;align-self:center;text-align:left;color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700">100% responsivo sem precisar ajustar </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-78e39e66 " data-element-id="78e39e66" data-id="78e39e66" style="width:366px;align-self:flex-start;text-align:left;color:#000000;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:23px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-28264abb " data-element-id="28264abb" data-id="28264abb" style="padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-760d31b7 " data-element-id="760d31b7" data-id="760d31b7" style="border-radius:20px 20px 20px 20px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40724-2.png" alt="" loading="lazy" decoding="async" style="border-radius:20px 20px 20px 20px"></div></section><style>.blocos{
+    border-radius: 20px;
+    background: linear-gradient(-90deg, #AC9CBE, #F7F8FA) !important
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-503bfc21 blocos" data-element-id="503bfc21" data-id="503bfc21" style="flex-direction:row;justify-content:center;align-items:center;padding:20px 20px 20px 40px;width:100%;--e-mobile-padding:30px 30px 30px 30px;--e-mobile-padding:30px 30px 30px 30px;;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-368e90c6 " data-element-id="368e90c6" data-id="368e90c6" style="width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-13a9f2d8 " data-element-id="13a9f2d8" data-id="13a9f2d8" style="margin:0px 0px 0px 0px;width:1000px;align-self:center;text-align:left;color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700">Comunidade ativa com suporte real </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-3140a43a " data-element-id="3140a43a" data-id="3140a43a" style="width:366px;align-self:flex-start;text-align:left;color:#000000;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:23px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-4f4f6b28 " data-element-id="4f4f6b28" data-id="4f4f6b28" style="padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-32fae788 " data-element-id="32fae788" data-id="32fae788" style="border-radius:20px 20px 20px 20px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40724-3.png" alt="" loading="lazy" decoding="async" style="border-radius:20px 20px 20px 20px"></div></section><style>.blocos{
+    border-radius: 20px;
+    background: linear-gradient(-90deg, #AC9CBE, #F7F8FA) !important
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-3d180e61 blocos" data-element-id="3d180e61" data-id="3d180e61" style="flex-direction:row;justify-content:center;align-items:center;padding:20px 20px 20px 40px;width:100%;--e-mobile-padding:30px 30px 30px 30px;--e-mobile-padding:30px 30px 30px 30px;;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-f772db0 " data-element-id="f772db0" data-id="f772db0" style="width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-21d1bca2 " data-element-id="21d1bca2" data-id="21d1bca2" style="margin:0px 0px 0px 0px;width:1000px;align-self:center;text-align:left;color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700">Velocidade top no PageSpeed e GTMetrix </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-6a37b649 " data-element-id="6a37b649" data-id="6a37b649" style="width:366px;align-self:flex-start;text-align:left;color:#000000;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:23px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-7b7e807b " data-element-id="7b7e807b" data-id="7b7e807b" style="padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-117ec4cb " data-element-id="117ec4cb" data-id="117ec4cb" style="border-radius:20px 20px 20px 20px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40724-4.png" alt="" loading="lazy" decoding="async" style="border-radius:20px 20px 20px 20px"></div></section><style>.blocos{
+    border-radius: 20px;
+    background: linear-gradient(-90deg, #AC9CBE, #F7F8FA) !important
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-3c95ac4e blocos" data-element-id="3c95ac4e" data-id="3c95ac4e" style="flex-direction:row;justify-content:center;align-items:center;padding:20px 20px 20px 40px;width:100%;--e-mobile-padding:30px 30px 30px 30px;--e-mobile-padding:30px 30px 30px 30px;;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-2400b4b4 " data-element-id="2400b4b4" data-id="2400b4b4" style="width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-4d43d456 " data-element-id="4d43d456" data-id="4d43d456" style="margin:0px 0px 0px 0px;width:1000px;align-self:center;text-align:left;color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#000000;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:42px;font-weight:700">Tutoriais e curso completo incluídos </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-1f6fb96e " data-element-id="1f6fb96e" data-id="1f6fb96e" style="width:366px;align-self:flex-start;text-align:left;color:#000000;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:23px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-7479fede " data-element-id="7479fede" data-id="7479fede" style="padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-38232ec7 " data-element-id="38232ec7" data-id="38232ec7" style="border-radius:20px 20px 20px 20px"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40724-5.png" alt="" loading="lazy" decoding="async" style="border-radius:20px 20px 20px 20px"></div></section><style>.blocos{
+    border-radius: 20px;
+    background: linear-gradient(-90deg, #AC9CBE, #F7F8FA) !important
+}</style></section><div class="elementor-element elementor-widget elementor-widget-html elementor-element-760d951 " data-element-id="760d951" data-id="760d951">
+<style>
+  .container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 6rem 1rem;
+  }
+
+  /* Estado base */
+  .blocos{
+    filter: blur(5px);
+    opacity: 0.6;
+    transition: filter .35s ease, opacity .35s ease; /* anima pelo CSS p/ ida e volta iguais */
+    will-change: filter, opacity;
+  }
+
+  /* Ativo (o que cruza o centro da viewport) */
+  .blocos.is-active{
+    filter: blur(0);
+    opacity: 1;
+  }
+
+  /* Acessibilidade */
+  @media (prefers-reduced-motion: reduce){
+    .blocos{ filter:none!important; opacity:1!important; transition:none!important; }
+  }
+</style>
+
+
+</div><style>.elementor-element[data-element-id="5242ee76"]{
+    transition: none !important
+}</style></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-3a862739 " data-element-id="3a862739" data-id="3a862739" style="flex-direction:column;gap:70px;padding:0px 0px 80px 0px;display:flex;flex-direction:column;align-items:stretch"><section class="elementor-element e-con e-flex elementor-container elementor-element-6db68b34 " data-element-id="6db68b34" data-id="6db68b34" style="flex-direction:row;justify-content:center;align-items:center;gap:0px;display:flex;flex-direction:row;align-items:center"><div class="elementor-element elementor-widget elementor-widget-icon elementor-element-24d872d1 " data-element-id="24d872d1" data-id="24d872d1" style="margin:0px 0px 0px 0px;align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/1Group-1707478150.svg" alt="" style="width:148px"></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-72c7d309 title" data-element-id="72c7d309" data-id="72c7d309" style="padding:0px 0px 0px 0px;margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700;--e-mobile-width:255px;--e-mobile-font-size:22px;--e-mobile-font-size:22px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700">Os Melhores Web Designers do Mercado já utilizam o SnapPages </h2></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-6d0366b " data-element-id="6d0366b" data-id="6d0366b" style="flex-direction:row;justify-content:center;align-items:center;gap:5px;width:100%;align-self:stretch;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-3a2c3f53 depo" data-element-id="3a2c3f53" data-id="3a2c3f53" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-480c920b depo" data-element-id="480c920b" data-id="480c920b" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-4b5aaffe depo" data-element-id="4b5aaffe" data-id="4b5aaffe" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-637fd94e depo" data-element-id="637fd94e" data-id="637fd94e" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-af615c1 depo" data-element-id="af615c1" data-id="af615c1" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-556038f3 depo" data-element-id="556038f3" data-id="556038f3" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-4e47fcb0 depo" data-element-id="4e47fcb0" data-id="4e47fcb0" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-bda6774 depo" data-element-id="bda6774" data-id="bda6774" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-4db9c18 depo" data-element-id="4db9c18" data-id="4db9c18" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-5b8b7f1f depo" data-element-id="5b8b7f1f" data-id="5b8b7f1f" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><section class="elementor-element e-con e-flex elementor-container elementor-element-484aaad4 depo" data-element-id="484aaad4" data-id="484aaad4" style="width:100%;background-image:url(&quot;https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40735.png&quot;);background-position:center center;background-size:cover;background-repeat:no-repeat;display:flex;flex-direction:column;align-items:stretch"></section><style>.depo:hover{
+    height: 400px;
+    min-width: 250px !important;
+    filter: none;
+    rotate: -3deg;
+    border-radius: 10px;
+    border: solid 1px
+}
+
+.depo{
+    height: 400px;
+    width: 100px !important;
+    filter: grayscale(100%);
+    border-radius: 10px;
+    border: solid 1px;
+    transition: 0.4s ease all;
+}</style></section></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-dd313ec " data-element-id="dd313ec" data-id="dd313ec" style="flex-direction:column;display:flex;flex-direction:column;align-items:stretch"><section class="elementor-element e-con e-flex elementor-container elementor-element-67488f73 " data-element-id="67488f73" data-id="67488f73" style="z-index:2;min-height:699px;gap:10px;padding:70px 0px 70px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-350bde1f title2" data-element-id="350bde1f" data-id="350bde1f" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:35px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:35px;font-weight:700">Eu vou te dar mais um motivo pra você nem pensar duas vezes: </h2></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-51dace42 " data-element-id="51dace42" data-id="51dace42" style="margin:0px -59px 0px 0px;width:674px;align-self:center;text-align:center;--e-mobile-width:293px;--e-mobile-margin:0px -13px 0px 0px;--e-mobile-margin:0px -13px 0px 0px;"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478125.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-3eccc6a2 " data-element-id="3eccc6a2" data-id="3eccc6a2" style="margin:0px 0px -59px 0px;width:501px;align-self:center;text-align:center;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:20px;font-weight:400;line-height:26px;--e-mobile-width:281px;--e-mobile-font-size:14px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:14px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Além do SnapPages você também recebe acesso gratuito ao SnapAssets, nosso banco com mais de 500 criativos, carrosséis e landing pages 100% editáveis no figma para diversos nichos, Saúde, Imóveis, lançamento… Basta copiar, colar e editar. </p></div><section class="elementor-element e-con e-flex elementor-container elementor-element-aea7028 " data-element-id="aea7028" data-id="aea7028" style="justify-content:center;align-items:center;width:100%;display:flex;flex-direction:column;align-items:center"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-4d9d0c7d " data-element-id="4d9d0c7d" data-id="4d9d0c7d" style="margin:0px -62px -221px -36px;align-self:flex-start"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40727.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-157ce9a0 " data-element-id="157ce9a0" data-id="157ce9a0" style="margin:137px 12px -384px 11px;align-self:flex-start"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40728.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-747e55d1 " data-element-id="747e55d1" data-id="747e55d1" style="margin:225px 95px -481px 92px;align-self:flex-start"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40729.png" alt="" loading="lazy" decoding="async"></div><section class="elementor-element e-con e-flex elementor-container elementor-element-49cefb00 " data-element-id="49cefb00" data-id="49cefb00" style="width:100%;justify-content:center;align-items:center;gap:0px;display:flex;flex-direction:column;align-items:center"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-fab8203 notebook-screen" data-element-id="fab8203" data-id="fab8203" style="align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478159.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-555e866f " data-element-id="555e866f" data-id="555e866f"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478158.png" alt="" loading="lazy" decoding="async"></div></section><div class="elementor-element elementor-widget elementor-widget-image elementor-element-59cb69f1 " data-element-id="59cb69f1" data-id="59cb69f1" style="margin:-384px 0px 92px 0px;align-self:flex-end"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40731.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-7e7508bc " data-element-id="7e7508bc" data-id="7e7508bc" style="z-index:21;margin:-535px 103px 313px 28px;align-self:flex-end"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40732.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-47761439 " data-element-id="47761439" data-id="47761439" style="margin:-779px -43px 451px 48px;align-self:flex-end"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Rectangle-40730.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-html elementor-element-1296811c " data-element-id="1296811c" data-id="1296811c"><style>.notebook-screen {
+    transform-origin: bottom;
+    transform: perspective(1000px) rotateX(90deg); /* Inicialmente fechada com perspectiva */
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .notebook-screen-aberto {
+    transform-origin: bottom;
+    transform: perspective(1000px) rotateX(0deg); /* Inicialmente fechada com perspectiva */
+    transition: transform 0.5s ease-in-out;
+  }</style></div></section><style>.elementor-element[data-element-id="67488f73"]{
+border-radius: 15px;
+border: 1px solid #BD95FF20;
+background: radial-gradient(60.05% 58.6% at 100% 78.78%, #271D34 0%, rgba(7, 7, 7, 0.00) 100%), radial-gradient(54.31% 91.23% at 8.92% 5.41%, #271D34 0%, #070707 100%);
+    
+}
+
+.elementor-element[data-element-id="67488f73"]::before{
+    content: "";
+    background: #9C4EFF;
+    width: 307px;
+    height: 8px;
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 200px;
+    box-shadow: 0px 20px 50px 02px #9C4EFF;
+    transition: 0.4s ease
+    
+}
+
+
+.elementor-element[data-element-id="67488f73"]:hover::before{
+    content: "";
+    background: #9C4EFF;
+    width: 107px;
+    height: 8px;
+    position: absolute;
+    top: 0px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 200px;
+    box-shadow: 0px 20px 50px 02px #9C4EFF;
+}</style></section></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-4426882 " data-element-id="4426882" data-id="4426882" style="min-height:690px;flex-direction:column;justify-content:center;align-items:center;padding:44px 0px 0px 0px;display:flex;flex-direction:column;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-755d1c1d " data-element-id="755d1c1d" data-id="755d1c1d" style="flex-direction:row;justify-content:center;align-items:center;padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-5722f2cc " data-element-id="5722f2cc" data-id="5722f2cc" style="width:100%;flex-direction:row;padding:0px 0px 0px 0px;--e-mobile-width:100px;;display:flex;flex-direction:row;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-29484358 perfil" data-element-id="29484358" data-id="29484358" style="margin:0px -39px 0px 0px;width:38px;align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Avatar-Imran.jpg.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-41c8c630 perfil" data-element-id="41c8c630" data-id="41c8c630" style="margin:0px -43px 0px 0px;width:46px;align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Avatar-Juan.jpg.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-7f57ab1f perfil" data-element-id="7f57ab1f" data-id="7f57ab1f" style="margin:0px -39px 0px 0px;width:38px;align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Avatar-Kyleigh.jpg.png" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-2af4301 perfil" data-element-id="2af4301" data-id="2af4301" style="margin:0px -18px 0px 0px;width:38px;align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Avatar-Paul-min.jpg.png" alt="" loading="lazy" decoding="async"></div></section><div class="elementor-element elementor-widget elementor-widget-image elementor-element-65d043db " data-element-id="65d043db" data-id="65d043db" style="align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/fi_156855.svg" alt="" loading="lazy" decoding="async"></div><style>.perfil:hover{
+    transform: translate(-5px, -10px);
+filter: grayscale(1);
+    
+}</style></section><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-7d55cee3 title2" data-element-id="7d55cee3" data-id="7d55cee3" style="margin:0px 0px 0px 0px;width:770px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700;--e-mobile-width:316px;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700">Veja os depoimentos de quem está lucrando 10x mais com menos tempo e esforço: </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-6ab9575f " data-element-id="6ab9575f" data-id="6ab9575f" style="margin:0px 0px 40px 0px;width:501px;align-self:center;text-align:center;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:20px;font-weight:400;line-height:26px;--e-mobile-width:316px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Enquanto outras ferramentas são feitas apenas para "vender" para designers, o SnapPages foi criado por quem vive o que você vive:</p></div><div class="elementor-element elementor-widget elementor-image-carousel swiper elementor-element-74cdbf77 " data-element-id="74cdbf77" data-id="74cdbf77" style="margin:0px 0px -10px 0px;border-radius:15px 15px 15px 15px"><div class="elementor-image-carousel-wrapper carousel-track swiper-wrapper" style="--carousel-duration:12s;--carousel-gap:;--e-mobile-carousel-gap:5px"><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-2.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-3.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-4.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-5.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-6.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-7.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-8.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-2.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-3.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-4.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-5.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-6.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-7.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-8.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div></div><style>.swiper{
+    overflow: visible;
+}
+
+.elementor-element[data-element-id="74cdbf77"]::before{
+content: "";
+position: absolute;
+top: 0;
+left: -20%;
+width: 50vw; /*defina o tamanho da máscara*/
+height: 100%;
+background: linear-gradient( to right, #0C0911, transparent); /*coloque a cor do bg na #*/
+z-index: 2;
+}
+
+.elementor-element[data-element-id="74cdbf77"]::after{
+content: "";
+position: absolute;
+top: 0;
+right: -20%;
+width: 50vw; /*defina o tamanho da máscara*/
+height: 100%;
+background: linear-gradient( to left, #0C0911, transparent); /*coloque a cor do bg na #*/
+z-index: 2;
+}</style></div><div class="elementor-element elementor-widget elementor-image-carousel swiper elementor-element-1779034f " data-element-id="1779034f" data-id="1779034f" style="margin:0px 0px -10px 0px;border-radius:15px 15px 15px 15px"><div class="elementor-image-carousel-wrapper carousel-track swiper-wrapper carousel-reverse" style="--carousel-duration:12s;--carousel-gap:;--e-mobile-carousel-gap:5px"><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-2.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-3.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-4.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-5.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-6.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-7.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-8.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-2.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-3.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-4.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-5.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-6.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-7.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-8.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div></div><style>.swiper{
+    overflow: visible;
+}
+
+.elementor-element[data-element-id="1779034f"]::before{
+content: "";
+position: absolute;
+top: 0;
+left: -20%;
+width: 50vw; /*defina o tamanho da máscara*/
+height: 100%;
+background: linear-gradient( to right, #0C0911, transparent); /*coloque a cor do bg na #*/
+z-index: 2;
+}
+
+.elementor-element[data-element-id="1779034f"]::after{
+content: "";
+position: absolute;
+top: 0;
+right: -20%;
+width: 50vw; /*defina o tamanho da máscara*/
+height: 100%;
+background: linear-gradient( to left, #0C0911, transparent); /*coloque a cor do bg na #*/
+z-index: 2;
+}</style></div><div class="elementor-element elementor-widget elementor-image-carousel swiper elementor-element-4e921729 " data-element-id="4e921729" data-id="4e921729" style="border-radius:15px 15px 15px 15px"><div class="elementor-image-carousel-wrapper carousel-track swiper-wrapper" style="--carousel-duration:12s;--carousel-gap:;--e-mobile-carousel-gap:5px"><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-2.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-3.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-4.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-5.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-6.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-7.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-8.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-2.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-3.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-4.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-5.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-6.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-7.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy-8.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div><div class="swiper-slide"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/BackgroundBorder-copy.jpg" alt="" loading="lazy" decoding="async" style="border-radius:15px 15px 15px 15px"></div></div><style>.swiper{
+    overflow: visible;
+}
+
+.elementor-element[data-element-id="4e921729"]::before{
+content: "";
+position: absolute;
+top: 0;
+left: -20%;
+width: 50vw; /*defina o tamanho da máscara*/
+height: 100%;
+background: linear-gradient( to right, #0C0911, transparent); /*coloque a cor do bg na #*/
+z-index: 2;
+}
+
+.elementor-element[data-element-id="4e921729"]::after{
+content: "";
+position: absolute;
+top: 0;
+right: -20%;
+width: 50vw; /*defina o tamanho da máscara*/
+height: 100%;
+background: linear-gradient( to left, #0C0911, transparent); /*coloque a cor do bg na #*/
+z-index: 2;
+}</style></div><style>.elementor-element[data-element-id="4426882"]::before{
+    content: "";
+    background-color: #ffffff10;
+    width: 500px;
+    height: 500px;
+    border-radius: 2000px;
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    transform: translatex(-50%);
+    mix-blend-mode: screen;
+    filter: blur(90px)
+}</style></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-25422660 " data-element-id="25422660" data-id="25422660" style="flex-direction:row;justify-content:center;align-items:center;gap:0px;padding:60px 0px 60px 0px;display:flex;flex-direction:row;align-items:center"><div class="elementor-element elementor-widget elementor-widget-icon elementor-element-26aab134 " data-element-id="26aab134" data-id="26aab134" style="margin:0px 0px 0px 0px;align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/selo-garantia-1.svg" alt="" style="width:286px"></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-60712cec title" data-element-id="60712cec" data-id="60712cec" style="width:305px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700;--e-mobile-width:270px;--e-mobile-font-size:38px;--e-mobile-font-size:38px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700">Teste 7 Dias Sem Riscos</h2></div></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-409e47ce " data-element-id="409e47ce" data-id="409e47ce" style="flex-direction:row;justify-content:center;align-items:flex-start;gap:70px;padding:80px 0px 80px 0px;display:flex;flex-direction:row;align-items:flex-start"><section class="elementor-element e-con e-flex elementor-container elementor-element-4ed7696f " data-element-id="4ed7696f" data-id="4ed7696f" style="min-height:1054px;flex-direction:row;justify-content:flex-start;align-items:flex-start;gap:0px;display:flex;flex-direction:row;align-items:flex-start"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-22eff090 title2" data-element-id="22eff090" data-id="22eff090" style="margin:0px 0px 0px 0px;width:347px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700;--e-mobile-text-align:center;--e-mobile-font-size:35px;--e-mobile-text-align:center;--e-mobile-font-size:35px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700">Para quem é o SnapPages?</h2></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-8522f8a " data-element-id="8522f8a" data-id="8522f8a" style="flex-direction:column;justify-content:center;align-items:center;gap:20px;width:100%;display:flex;flex-direction:column;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-5baddab9 bloco" data-element-id="5baddab9" data-id="5baddab9" style="padding:50px 50px 50px 50px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-160abe67 title2" data-element-id="160abe67" data-id="160abe67" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700">Designers que já fazem o layout, mas não implementam:</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-57544c0f " data-element-id="57544c0f" data-id="57544c0f" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:18px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div><style>.bloco{
+    border-radius: 17.246px;
+border: 1px solid #BD95FF20;
+background: linear-gradient(270deg, #070707 0%, #1B1424 100%) !important;
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-499a4011 bloco" data-element-id="499a4011" data-id="499a4011" style="z-index:111;padding:50px 50px 50px 50px;margin:0px 0px 0px 0px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-16ee6f62 title2" data-element-id="16ee6f62" data-id="16ee6f62" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700">Web Designers que querem economizar tempo e ganhar mais dinheiro: </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-638ea613 " data-element-id="638ea613" data-id="638ea613" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:18px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-27cf0eb0 bloco" data-element-id="27cf0eb0" data-id="27cf0eb0" style="z-index:111;padding:50px 50px 50px 50px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-103b2fa3 title2" data-element-id="103b2fa3" data-id="103b2fa3" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700">Agências de Marketing: </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-45285ebc " data-element-id="45285ebc" data-id="45285ebc" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:18px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-6763d1b4 bloco" data-element-id="6763d1b4" data-id="6763d1b4" style="z-index:2222;padding:50px 50px 50px 50px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-62bda235 title2" data-element-id="62bda235" data-id="62bda235" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:36px;font-weight:700">Infoprodutores: </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-4755f64 " data-element-id="4755f64" data-id="4755f64" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:18px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Seções, Páginas, Botões, Códigos, elementos disponíveis para uso, sem complicações, é só copiar e colar dentro da sua página. </p></div></section></section></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-187f776d " data-element-id="187f776d" data-id="187f776d" style="flex-direction:column;justify-content:center;align-items:flex-start;gap:70px;padding:80px 0px 80px 0px;display:flex;flex-direction:column;align-items:flex-start"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-439e2493 " data-element-id="439e2493" data-id="439e2493" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:50px;font-weight:700">Planos: </h2></div><section class="elementor-element e-con e-flex elementor-container elementor-element-740e0ad7 " data-element-id="740e0ad7" data-id="740e0ad7" style="flex-direction:row;padding:0px 0px 0px 0px;width:100%;display:flex;flex-direction:row;align-items:stretch"><section class="elementor-element e-con e-flex elementor-container elementor-element-5d504719 planos" data-element-id="5d504719" data-id="5d504719" style="padding:60px 60px 60px 60px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-605dd79a " data-element-id="605dd79a" data-id="605dd79a" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:45px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:45px;font-weight:700">Mensal</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-4a1ebb7a " data-element-id="4a1ebb7a" data-id="4a1ebb7a" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:15px;font-weight:400;line-height:20px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Mais de 500 Recursos Para Copiar e Colar <br /><br />SnapBuilder Gerador Automático de Páginas <br /><br />Atualizações semanais de recursos <br /><br />Tutoriais completos da plataforma <br /><br />Suporte Humanizado 24h <br /><br />7 Dias de teste sem riscos <br /><br />Adicione até 10 componentes próprios <br /><br />Curso de Figma, Implementação [Básico] <br /><br /><span style="color: #616161;">SnapAssets +500 Criativos, Carrosséis Editáveis </span><br /><br /><span style="color: #616161;">5 Licenças Elementor Pro (valem R$ xxxx) </span><br /><br /><span style="color: #616161;">Acesso a componentes da comunidade </span><br /><br /><span style="color: #616161;">Grupo de Networking e Suporte EXCLUSIVO </span><br /><br /><span style="color: #616161;">Acesso antecipado a atualizações </span><br /><br /><span style="color: #616161;">Curso de Figma, Implementação e Vendas </span></p></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-4c39d615 title" data-element-id="4c39d615" data-id="4c39d615" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:61px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:61px;font-weight:700">R$ 59,00</h2></div><div class="elementor-element elementor-widget elementor-widget-button elementor-element-5e20caf2 bt" data-element-id="5e20caf2" data-id="5e20caf2" style="align-self:center;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700;border-radius:900px 900px 900px 900px"><a class="elementor-button elementor-button-link" href="#" style="border-radius:900px 900px 900px 900px;padding:20px 60px 20px 60px;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700"><span class="elementor-button-content-wrapper"><img class="elementor-button-icon" src="https://dsgnrafa.com/wp-content/uploads/2025/10/Vector.svg" alt=""><span class="elementor-button-text">Comece Agora </span></span></a></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-38c338dc " data-element-id="38c338dc" data-id="38c338dc" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:center;color:#FFFFFF61;font-family:&quot;Roboto&quot;,sans-serif;font-size:12px;font-weight:400;line-height:17px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Compra 100% segura! Receba seu acesso<br />imediatamente após a confirmação do pagamento.</p></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-6c9016f7 " data-element-id="6c9016f7" data-id="6c9016f7" style="align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group.svg" alt="" loading="lazy" decoding="async"></div><style>.planos{
+border-radius: 20px;
+border: 1px solid #BD95FF20;
+background: radial-gradient(60.05% 58.6% at 100% 78.78%, #271D34 0%, rgba(7, 7, 7, 0.00) 100%), radial-gradient(54.31% 91.23% at 8.92% 5.41%, #271D34 0%, #070707 100%);
+}
+
+.planos::before{
+    content: "";
+    border-radius: inherit;
+background: radial-gradient(84.07% 67.56% at 0% 0%, #D9D9D9 0%, rgba(115, 115, 115, 0.00) 100%);    z-index: -1;
+opacity: 40%;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: -02px;
+    left: -06px;
+}</style></section><section class="elementor-element e-con e-flex elementor-container elementor-element-3ad95426 planos" data-element-id="3ad95426" data-id="3ad95426" style="padding:60px 60px 60px 60px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-6878cb23 " data-element-id="6878cb23" data-id="6878cb23" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:45px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:45px;font-weight:700">Mensal</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-145486d6 " data-element-id="145486d6" data-id="145486d6" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:15px;font-weight:400;line-height:20px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Mais de 500 Recursos Para Copiar e Colar <br /><br />SnapBuilder Gerador Automático de Páginas <br /><br />Atualizações semanais de recursos <br /><br />Tutoriais completos da plataforma <br /><br />Suporte Humanizado 24h <br /><br />7 Dias de teste sem riscos <br /><br />Adicione até 10 componentes próprios <br /><br />Curso de Figma, Implementação [Básico] <br /><br /><span style="color: #616161;">SnapAssets +500 Criativos, Carrosséis Editáveis </span><br /><br /><span style="color: #616161;">5 Licenças Elementor Pro (valem R$ xxxx) </span><br /><br /><span style="color: #616161;">Acesso a componentes da comunidade </span><br /><br /><span style="color: #616161;">Grupo de Networking e Suporte EXCLUSIVO </span><br /><br /><span style="color: #616161;">Acesso antecipado a atualizações </span><br /><br /><span style="color: #616161;">Curso de Figma, Implementação e Vendas </span></p></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-58ab27e2 title" data-element-id="58ab27e2" data-id="58ab27e2" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:61px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:61px;font-weight:700">R$ 59,00</h2></div><div class="elementor-element elementor-widget elementor-widget-button elementor-element-1d5c7f60 bt" data-element-id="1d5c7f60" data-id="1d5c7f60" style="align-self:center;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700;border-radius:900px 900px 900px 900px"><a class="elementor-button elementor-button-link" href="#" style="border-radius:900px 900px 900px 900px;padding:20px 60px 20px 60px;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700"><span class="elementor-button-content-wrapper"><img class="elementor-button-icon" src="https://dsgnrafa.com/wp-content/uploads/2025/10/Vector.svg" alt=""><span class="elementor-button-text">Comece Agora </span></span></a></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-e3d1253 " data-element-id="e3d1253" data-id="e3d1253" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:center;color:#FFFFFF61;font-family:&quot;Roboto&quot;,sans-serif;font-size:12px;font-weight:400;line-height:17px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Compra 100% segura! Receba seu acesso<br />imediatamente após a confirmação do pagamento.</p></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-1099fb56 " data-element-id="1099fb56" data-id="1099fb56" style="align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group.svg" alt="" loading="lazy" decoding="async"></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-426ae9a0 planos" data-element-id="426ae9a0" data-id="426ae9a0" style="padding:60px 60px 60px 60px;width:100%;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-2033fc5b " data-element-id="2033fc5b" data-id="2033fc5b" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:45px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:45px;font-weight:700">Mensal</h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-2ad1dcc6 " data-element-id="2ad1dcc6" data-id="2ad1dcc6" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:15px;font-weight:400;line-height:20px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Mais de 500 Recursos Para Copiar e Colar <br /><br />SnapBuilder Gerador Automático de Páginas <br /><br />Atualizações semanais de recursos <br /><br />Tutoriais completos da plataforma <br /><br />Suporte Humanizado 24h <br /><br />7 Dias de teste sem riscos <br /><br />Adicione até 10 componentes próprios <br /><br />Curso de Figma, Implementação [Básico] <br /><br /><span style="color: #616161;">SnapAssets +500 Criativos, Carrosséis Editáveis </span><br /><br /><span style="color: #616161;">5 Licenças Elementor Pro (valem R$ xxxx) </span><br /><br /><span style="color: #616161;">Acesso a componentes da comunidade </span><br /><br /><span style="color: #616161;">Grupo de Networking e Suporte EXCLUSIVO </span><br /><br /><span style="color: #616161;">Acesso antecipado a atualizações </span><br /><br /><span style="color: #616161;">Curso de Figma, Implementação e Vendas </span></p></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-73d11c2 title" data-element-id="73d11c2" data-id="73d11c2" style="margin:0px 0px 0px 0px;width:609px;align-self:center;text-align:center;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:61px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:61px;font-weight:700">R$ 59,00</h2></div><div class="elementor-element elementor-widget elementor-widget-button elementor-element-72a425ec bt" data-element-id="72a425ec" data-id="72a425ec" style="align-self:center;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700;border-radius:900px 900px 900px 900px"><a class="elementor-button elementor-button-link" href="#" style="border-radius:900px 900px 900px 900px;padding:20px 60px 20px 60px;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:15px;font-weight:700"><span class="elementor-button-content-wrapper"><img class="elementor-button-icon" src="https://dsgnrafa.com/wp-content/uploads/2025/10/Vector.svg" alt=""><span class="elementor-button-text">Comece Agora </span></span></a></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-7bfe6a28 " data-element-id="7bfe6a28" data-id="7bfe6a28" style="margin:0px 0px 0px 0px;width:378px;align-self:flex-start;text-align:center;color:#FFFFFF61;font-family:&quot;Roboto&quot;,sans-serif;font-size:12px;font-weight:400;line-height:17px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Compra 100% segura! Receba seu acesso<br />imediatamente após a confirmação do pagamento.</p></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-175e3596 " data-element-id="175e3596" data-id="175e3596" style="align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group.svg" alt="" loading="lazy" decoding="async"></div></section></section><style>.elementor-element[data-element-id="187f776d"]::before{
+    content: "";
+    background-color: #CAB6EC10;
+    width: 500px;
+    height: 500px;
+    border-radius: 2000px;
+    position: absolute;
+    top: -30%;
+    left: 50%;
+    transform: translatex(-50%);
+    mix-blend-mode: screen;
+    filter: blur(90px);z-index: 22222;
+}</style></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-4c7ad435 " data-element-id="4c7ad435" data-id="4c7ad435" style="flex-direction:row-reverse;justify-content:center;align-items:center;gap:70px;padding:80px 0px 80px 0px;display:flex;flex-direction:row-reverse;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-107b2a96 " data-element-id="107b2a96" data-id="107b2a96" style="flex-direction:column;justify-content:center;align-items:center;gap:20px;display:flex;flex-direction:column;align-items:center"><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-52670673 " data-element-id="52670673" data-id="52670673" style="margin:0px 0px 0px 0px;width:875px;align-self:flex-start;text-align:left;color:#FFFFFF8F;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Conheça a Mente por trás do SnapPages </p></div><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-5b48bb78 " data-element-id="5b48bb78" data-id="5b48bb78" style="margin:0px 0px 0px 0px;width:609px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:75px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:75px;font-weight:700">Luide Morais </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-6d313651 " data-element-id="6d313651" data-id="6d313651" style="margin:0px 0px 0px 0px;width:875px;align-self:flex-start;text-align:left;color:#FFFFFFDE;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Eu era só mais um designer frustrado. </p><p>Hoje viajo pelo mundo vendendo páginas que demoro 45 minutos pra montar. Passei anos montando páginas do zero, noites viradas mexendo em responsividade, vendo cliente reclamar de velocidade…Ganhei experiência, mas quase perdi minha saúde. </p><p>O SnapPages nasceu da minha raiva e virou a ferramenta que eu daria tudo pra ter conhecido quando comecei. </p><p>Agora, ela está nas suas mãos. <br />Teste por 7 dias. Se não mudar sua rotina, cancela sem pagar nada.<br />Mas se mudar… bem-vindo ao seu próximo salto de carreira. </p></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-e5f2145 " data-element-id="e5f2145" data-id="e5f2145" style="flex-direction:column;justify-content:center;align-items:center;gap:20px;width:100%;display:flex;flex-direction:column;align-items:center"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-3d9ac344 " data-element-id="3d9ac344" data-id="3d9ac344"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Group-1707478147.png" alt="" loading="lazy" decoding="async"></div></section></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-4a330fc " data-element-id="4a330fc" data-id="4a330fc" style="flex-direction:row;justify-content:center;align-items:center;gap:70px;padding:80px 0px 80px 0px;display:flex;flex-direction:row;align-items:center"><section class="elementor-element e-con e-flex elementor-container elementor-element-63f202a1 " data-element-id="63f202a1" data-id="63f202a1" style="flex-direction:column;justify-content:center;align-items:center;gap:30px;display:flex;flex-direction:column;align-items:center"><div class="elementor-element elementor-widget elementor-widget-heading elementor-element-2ab9404a " data-element-id="2ab9404a" data-id="2ab9404a" style="margin:0px 0px 0px 0px;width:305px;align-self:flex-start;text-align:left;color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:48px;font-weight:700;--e-mobile-font-size:28px;--e-mobile-font-size:28px;"><h2 class="elementor-heading-title elementor-size-default" style="color:#FFFFFF;font-family:&quot;Plus Jakarta Sans&quot;,sans-serif;font-size:48px;font-weight:700">Perguntas Frequentes: </h2></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-250248c2 " data-element-id="250248c2" data-id="250248c2" style="margin:0px 0px 0px 0px;width:421px;align-self:flex-start;text-align:left;color:#FFFFFF8F;font-family:&quot;Roboto&quot;,sans-serif;font-size:17px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Aqui listamos as principais dúvidas dos usuários antes de assinar o SnapPages, mas caso ainda tenha alguma pergunta, basta clicar no botão abaixo e entrar em contato diretamente com nossa equipe pelo whatsapp! </p></div><div class="elementor-element elementor-widget elementor-widget-image elementor-element-7f9c459e " data-element-id="7f9c459e" data-id="7f9c459e" style="width:389px;align-self:flex-start"><a href="#"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Container.svg" alt="" loading="lazy" decoding="async" style="width:100%"></a></div></section><section class="elementor-element e-con e-flex elementor-container elementor-element-7fb32a0a " data-element-id="7fb32a0a" data-id="7fb32a0a" style="flex-direction:column;justify-content:center;align-items:center;gap:20px;width:100%;display:flex;flex-direction:column;align-items:center"><div class="elementor-element elementor-widget elementor-widget-nested-accordion e-n-accordion elementor-element-253c0e4c " data-element-id="253c0e4c" data-id="253c0e4c"><details class="e-n-accordion-item"><summary class="e-n-accordion-item-title">E se eu assinar e não gostar? <span class="e-n-accordion-item-title-icon"><span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></span></summary><div class="e-n-accordion-item-content"><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-68c39fb5 " data-element-id="68c39fb5" data-id="68c39fb5" style="margin:0px 0px 0px 0px;width:841px;align-self:flex-start;text-align:left;color:#FFFFFF8F;font-family:&quot;Roboto&quot;,sans-serif;font-size:16px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>Aqui listamos as principais dúvidas dos usuários antes de assinar o SnapPages, mas caso ainda tenha alguma pergunta, basta clicar no botão abaixo e entrar em contato diretamente com nossa equipe pelo whatsapp! </p></div></div></details><details class="e-n-accordion-item"><summary class="e-n-accordion-item-title">E se eu assinar e não gostar? <span class="e-n-accordion-item-title-icon"><span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></span></summary><div class="e-n-accordion-item-content"></div></details><style>.e-n-accordion-item-title-icon span>svg {
+    fill: #FFBEF9 !important;
+}
+</style></div></section></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-58f45cfc " data-element-id="58f45cfc" data-id="58f45cfc" style="flex-direction:row;justify-content:space-between;align-items:center;padding:40px 0px 40px 0px;border-style:solid;border-width:01px 0px 0px 0px;border-color:#FFBAFC30;background-color:#FFABFB0A;display:flex;flex-direction:row;align-items:center"><div class="elementor-element elementor-widget elementor-widget-image elementor-element-207fd783 " data-element-id="207fd783" data-id="207fd783" style="align-self:center"><img src="https://dsgnrafa.com/wp-content/uploads/2025/10/Logo-2.svg" alt="" loading="lazy" decoding="async"></div><div class="elementor-element elementor-widget elementor-widget-text-editor elementor-element-190cfee7 " data-element-id="190cfee7" data-id="190cfee7" style="margin:0px 0px 0px 0px;width:421px;align-self:center;text-align:left;color:#FFFFFF8F;font-family:&quot;Roboto&quot;,sans-serif;font-size:14px;font-weight:400;line-height:25px;--e-mobile-width:281px;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;--e-mobile-font-size:15px;--e-mobile-line-height:1.3em;--e-mobile-letter-spacing:-0.02em;"><p>© 2025 SnapPages. Todos os direitos reservados.</p></div></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-65f93762 " data-element-id="65f93762" data-id="65f93762" style=";display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-html elementor-element-6684099d " data-element-id="6684099d" data-id="6684099d">
+
+
+
+<style>
+  @media only screen and (min-width: 600px) {
+.cursor-inner {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: white;
+    pointer-events: none;
+    z-index: 9999999999999999;
+    transform: translate(-50%, -50%);
+  }
+
+  .cursor-outer {
+    position: fixed;
+    width: 40px;
+    height: 40px;
+    border: 2px solid #9C4EFF;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 9999999999999999;
+    transform: translate(-50%, -50%);
+  }}
+</style>
+
+
+
+
+
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css">
+
+</div></section>
+<section class="elementor-element e-con e-flex elementor-container elementor-element-5c0762b9 " data-element-id="5c0762b9" data-id="5c0762b9" style="z-index:999999999999;min-height:270px;flex-direction:column;--e-wide-width:;--e-wide-max-width:;--e-wide-min-height:;--e-wide-padding:px px px px;--e-wide-margin:px px px px;--e-wide-gap:;--e-laptop-width:;--e-laptop-max-width:;--e-laptop-min-height:;--e-laptop-padding:px px px px;--e-laptop-margin:px px px px;--e-laptop-gap:;;display:flex;flex-direction:column;align-items:stretch"><div class="elementor-element elementor-widget elementor-widget-html elementor-element-5749e8dd " data-element-id="5749e8dd" data-id="5749e8dd" style=";--e-wide-width:;--e-wide-padding:px px px px;--e-wide-margin:px px px px;--e-laptop-width:;--e-laptop-padding:px px px px;--e-laptop-margin:px px px px;"><div class="blur blur-1"></div>
+<div class="blur blur-2"></div>
+<div class="blur blur-3"></div>
+<div class="blur blur-4"></div>
+<div class="blur blur-5"></div>
+<div class="blur blur-6"></div>
+<div class="blur blur-7"></div>
+<div class="blur blur-8"></div>
+
+<style>.elementor-element[data-element-id="5749e8dd"]{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 9;
+    background: none;
+}
+
+.blur{
+    position:  absolute;
+    inset:  0;
+    pointer-events:  none;
+}
+
+.blur-1{
+    z-index: 1;
+    backdrop-filter:  blur(0.25px);
+    -webkit-backdrop-filter:  blur(0.25px);
+    mask-image:  linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 12.5%, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 37.5%);
+    -webkit-mask-image:  linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 12.5%, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 0) 37.5%);
+}
+
+.blur-2{
+    z-index: 2;
+    backdrop-filter:  blur(0.5px);
+    -webkit-backdrop-filter:  blur(0.5px);
+    mask-image:  linear-gradient(to bottom, rgba(0, 0, 0, 0) 12.5%, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 1) 37.5%, rgba(0, 0, 0, 0) 50%);
+    -webkit-mask-image:  linear-gradient(to bottom,rgba(0, 0, 0, 0) 12.5%, rgba(0, 0, 0, 1) 25%, rgba(0, 0, 0, 1) 37.5%, rgba(0, 0, 0, 0) 50%);
+}
+
+.blur-3{
+    z-index: 3;
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 1) 37.5%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0) 62.5%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 25%, rgba(0, 0, 0, 1) 37.5%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0) 62.5%);
+}
+
+.blur-4{
+    z-index: 4;
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 37.5%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 1) 62.5%, rgba(0, 0, 0, 0) 75%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 37.5%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 1) 62.5%, rgba(0, 0, 0, 0) 75%);
+}
+
+.blur-5{
+    z-index: 5;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 1) 62.5%, rgba(0, 0, 0, 1) 75%, rgba(0, 0, 0, 0) 87.5%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 1) 62.5%, rgba(0, 0, 0, 1) 75%, rgba(0, 0, 0, 0) 87.5%);
+}
+
+.blur-6{
+    z-index: 6;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 62.5%, rgba(0, 0, 0, 1) 75%, rgba(0, 0, 0, 1) 87.5%, rgba(0, 0, 0, 0) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 62.5%, rgba(0, 0, 0, 1) 75%, rgba(0, 0, 0, 1) 87.5%, rgba(0, 0, 0, 0) 100%);
+}
+
+.blur-7{
+    z-index: 7;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 75%, rgba(0, 0, 0, 1) 87.5%, rgba(0, 0, 0, 1) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 75%, rgba(0, 0, 0, 1) 87.5%, rgba(0, 0, 0, 1) 100%);
+}
+
+.blur-8{
+    z-index: 8;
+    backdrop-filter: blur(32px);
+    -webkit-backdrop-filter: blur(32px);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 87.5%, rgba(0, 0, 0, 1) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 87.5%, rgba(0, 0, 0, 1) 100%);
+}
+
+.scroll-left{
+    opacity: 0;
+    transition: 0.5s ease all;
+    transform: translate(-30px, 0);
+}
+
+.scroll-right{
+    opacity: 0;
+    transition: 0.5s ease all;
+    transform: translate(30px, 0);
+}
+
+.scroll-bottom{
+    opacity: 0;
+    filter: blur(7px);
+    transition: 0.5s ease all;
+    transform: translate(0, 80px);
+}
+
+.scroll-top{
+    opacity: 0;
+    transition: 0.5s ease all;
+    transform: translate(0, -80px);
+}
+
+.ativo{
+    opacity: 1;
+    filter: blur(0px);
+    transition: 0.5s ease all;
+    transform: translate(0, 0);
+}
+
+@media only screen and (min-width: 600px) {
+.e1{
+        transition: 0.5s 0.5s ease all;
+}
+.e2{
+        transition: 0.5s 1s ease all;
+}
+.e3{
+        transition: 0.5s 1.5s ease all;
+}
+.e4{
+        transition: 0.5s 2s ease all;
+}}</style></div><style>.elementor-element[data-element-id="5c0762b9"]{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 9;
+    pointer-events: none;
+}</style></section></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.to(".selecionado", {
+        "--bg-position": "-100%", // Valor final da variável CSS ao terminar o scroll
+        ease: "none",
+        scrollTrigger: {
+            trigger: ".selecionado",
+            start: "top bottom-=30%", // Início da animação quando o topo do elemento entra na parte inferior da viewport
+            end: "bottom center", // Finaliza a animação quando a base do elemento sai da parte superior da viewport
+            scrub: true, // Suaviza a transição com base no scroll
+            //markers: true // Marca pontos importantes para debug
+        }
+    });
+});
+</script>
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+
+  gsap.utils.toArray(".video").forEach((el) => {
+    ScrollTrigger.create({
+      trigger: el,
+      start: "top 60%",     // quando o topo do elemento chega a 80% da viewport
+      end: "bottom 20%",    // e sai da parte de baixo
+      toggleClass: { targets: el, className: "video-ativoo" },
+      markers: false
+    });
+  });
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  gsap.registerPlugin(ScrollTrigger);
+
+  const blocks = gsap.utils.toArray('.blocos');
+
+  // Cria um ScrollTrigger por bloco; quem estiver entre 'top center' e 'bottom center' recebe .is-active
+  blocks.forEach((el) => {
+    ScrollTrigger.create({
+      trigger: el,
+      start: 'top center',       // ajuste fino? use 'top 58%' e 'bottom 58%' para foco um pouco acima
+      end: 'bottom center',
+      toggleClass: { targets: el, className: 'is-active' },
+      // markers: true
+    });
+  });
+
+  // Garante avaliação imediata no carregamento/redimensionamento
+  ScrollTrigger.refresh();
+});
+</script>
+<script>
+  gsap.registerPlugin(ScrollTrigger);
+
+  gsap.to(".notebook-screen", {
+    className: "notebook-screen notebook-screen-aberto",
+    scrollTrigger: {
+      trigger: ".notebook-screen",
+      start: "top bottom-=7%",
+      end: "top bottom",
+      scrub: true,
+      markers: false
+    }
+  });
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        console.log('JS carregado!');
+        const button = document.querySelector('.elementor-button-link');
+        let lastPercentage = 0;  // Armazena a última posição do brilho
+        const brilhoWidth = 15;  // Largura do brilho em porcentagem (15%)
+
+        if (button) {
+            // Usando mousemove para atualizar o brilho do after em tempo real
+            button.addEventListener('mousemove', (e) => {
+                const rect = button.getBoundingClientRect();
+                const mouseX = e.clientX - rect.left;  // Posição do mouse em relação ao botão
+                const buttonWidth = rect.width;
+
+                // Calcular a posição em porcentagem e centralizar o brilho
+                let percentage = ((mouseX / buttonWidth) * 100) - (brilhoWidth / 2);
+
+                // Ajuste de limites para garantir que o brilho não ultrapasse as bordas
+                if (percentage < 0) {
+                    percentage = 0;  // Impede o brilho de ultrapassar a borda esquerda
+                }
+                if (percentage > 100 - brilhoWidth) {
+                    percentage = 100 - brilhoWidth;  // Impede o brilho de ultrapassar a borda direita
+                }
+
+                // Atualiza a variável CSS --left instantaneamente para centralizar o brilho
+                button.style.setProperty('--left', `${percentage}%`);
+                lastPercentage = percentage;  // Atualiza a última posição do brilho
+            });
+
+            // Quando o mouse sai do botão, mantém o brilho na última posição
+            button.addEventListener('mouseleave', () => {
+                // Mantém a última posição do brilho, mesmo após sair do botão
+                button.style.setProperty('--left', `${lastPercentage}%`);
+            });
+        } else {
+            console.log('Botão não encontrado!');
+        }
+    });
+</script>
+<script>
+  document.body.insertAdjacentHTML('beforeend', '<div class="cursor-inner"></div><div class="cursor-outer"></div>');
+
+  const cursorInner = document.querySelector(".cursor-inner");
+  const cursorOuter = document.querySelector(".cursor-outer");
+
+  let mouseX = 0, mouseY = 0;
+  let innerX = 0, innerY = 0;
+  let outerX = 0, outerY = 0;
+
+  const lerp = (start, end, factor) => start + (end - start) * factor;
+
+  document.addEventListener("mousemove", (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+  });
+
+  function animateCursor() {
+    innerX = lerp(innerX, mouseX, 0.25); // cursor interno: mais suave
+    innerY = lerp(innerY, mouseY, 0.25);
+
+    outerX = lerp(outerX, mouseX, 0.15); // cursor externo: mais ágil
+    outerY = lerp(outerY, mouseY, 0.15);
+
+    cursorInner.style.left = `${innerX}px`;
+    cursorInner.style.top = `${innerY}px`;
+
+    cursorOuter.style.left = `${outerX}px`;
+    cursorOuter.style.top = `${outerY}px`;
+
+    requestAnimationFrame(animateCursor);
+  }
+
+  animateCursor(); // iniciar a animação
+</script>
+<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+<script>
+    if (window.innerWidth > 1024) { // Só roda se a tela for maior que 1024px
+        const lenis = new Lenis({
+          duration: 1.7,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          orientation: 'vertical',
+          gestureOrientation: 'vertical',
+          smoothWheel: true,
+          wheelMultiplier: 1,
+          touchMultiplier: 2,
+          infinite: false,
+        })
+
+        function raf(time) {
+          lenis.raf(time)
+          requestAnimationFrame(raf)
+        }
+
+        requestAnimationFrame(raf)
+    }
+</script>
+<script>
+    const elementos = document.querySelectorAll('.scroll-left, .scroll-right, .scroll-bottom, .scroll-top');
+    const posicaoScroll = window.innerHeight * 0.5;
+    
+    function fadeScroll(){
+        elementos.forEach((elemento) => {
+            const elementoTop = elemento.getBoundingClientRect().top - posicaoScroll;
+        if(elementoTop < 320) {
+            elemento.classList.add('ativo');
+        }
+        else {
+            elemento.classList.remove('ativo');
+        }
+        })
+    }
+    
+    window.addEventListener('scroll', fadeScroll);
+</script>
+</body></html>
