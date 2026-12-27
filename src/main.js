@@ -80,7 +80,7 @@ function applyTypography(s, el, prefix = '') {
   const weight = s[prefix + 'typography_font_weight'];
   const line = s[prefix + 'typography_line_height'];
   const letter = s[prefix + 'typography_letter_spacing'];
-  if (family) set(el, 'fontFamily', '"' + family + '", sans-serif');
+  if (family) set(el, 'fontFamily', '"' + (family === 'Plus Jakarta' ? 'Plus Jakarta Sans' : family) + '", sans-serif');
   if (size) set(el, 'fontSize', unit(size));
   if (weight) set(el, 'fontWeight', weight);
   if (line) set(el, 'lineHeight', unit(line));
@@ -149,7 +149,7 @@ function applyCustomCss(node, el) {
   if (!css) return;
   const style = document.createElement('style');
   const selector = '.elementor-element[data-element-id="' + node.id + '"]';
-  style.textContent = css.replace(/selector/g, selector);
+  style.textContent = css.replace(/selector/g, selector).replace(/"Plus Jakarta"/g, '"Plus Jakarta Sans"');
   document.head.append(style);
 }
 function applyMotionFx(s, el) {
@@ -421,6 +421,7 @@ function renderHtmlWidget(node) {
     });
     script.remove();
   });
+  template.content.querySelectorAll('style').forEach(styleNode => { styleNode.textContent = styleNode.textContent.replace(/"Plus Jakarta"/g, '"Plus Jakarta Sans"'); });
   template.content.querySelectorAll('link[rel="stylesheet"]').forEach(link => {
     const css = document.createElement('link');
     css.rel = 'stylesheet';
