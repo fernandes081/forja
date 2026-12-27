@@ -361,23 +361,29 @@ function renderIcon(node) {
 }
 function renderCarousel(node) {
   const s = node.settings || {};
-  const el = make('div', 'elementor-element elementor-widget elementor-image-carousel', node);
+  const el = make('div', 'elementor-element elementor-widget elementor-image-carousel swiper', node);
   const track = document.createElement('div');
-  track.className = 'elementor-image-carousel-wrapper carousel-track';
-  const images = s.carousel || [];
+  track.className = 'elementor-image-carousel-wrapper carousel-track swiper-wrapper';
+  const images = Array.isArray(s.carousel) ? s.carousel : [];
   const repeats = images.length > 1 ? [...images, ...images] : images;
   repeats.forEach(item => {
+    const slide = document.createElement('div');
+    slide.className = 'swiper-slide';
     const img = document.createElement('img');
-    img.src = item.url;
+    img.src = item.url || '';
     img.alt = item.alt || '';
     img.loading = 'lazy';
     img.decoding = 'async';
-    track.append(img);
+    if (s.image_border_radius) img.style.borderRadius = sides(s.image_border_radius);
+    slide.append(img);
+    track.append(slide);
   });
-  const speed = Number(s.speed || s.autoplay_speed || 45000);
-  cssVar(el, '--carousel-duration', Math.max(12, speed / 1000) + 's');
-  if (s.image_spacing) cssVar(el, '--carousel-gap', unit(s.image_spacing));
+  const duration = Number(s.speed || s.autoplay_speed || 45000);
+  cssVar(el, '--carousel-duration', Math.max(12, duration / 1000) + 's');
+  const spacing = s.image_spacing_custom || s.image_spacing_custom_mobile;
+  if (spacing) cssVar(el, '--carousel-gap', unit(spacing));
   if (s.pause_on_hover === 'yes') el.classList.add('pause-on-hover');
+  if (s.direction === 'rtl') track.classList.add('carousel-reverse');
   el.append(track);
   return el;
 }
@@ -487,18 +493,20 @@ async function executeHtmlScripts() {
   };
   try {
     for (const item of scriptsToRun) {
-      if (item.src) {
-        await loadScript(item.src);
-      } else if (item.text.trim()) {
-        const script = document.createElement('script');
-        item.attrs.forEach(([name, value]) => script.setAttribute(name, value));
-        script.textContent = item.text;
-        document.body.append(script);
-        script.remove();
+      try {
+        if (item.src) {
+          await loadScript(item.src);
+        } else if (item.text.trim()) {
+          const script = document.createElement('script');
+          item.attrs.forEach(([name, value]) => script.setAttribute(name, value));
+          script.textContent = item.text;
+          document.body.append(script);
+          script.remove();
+        }
+      } catch (error) {
+        console.warn('Script complementar não carregado; continuando os demais:', item.src || 'script inline', error);
       }
     }
-  } catch (error) {
-    console.warn('Um script complementar não pôde ser carregado:', error);
   } finally {
     document.addEventListener = originalAdd;
   }
