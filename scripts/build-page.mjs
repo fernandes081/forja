@@ -36,7 +36,41 @@ function style(s){
 }
 function classes(s){return [s._css_classes||s.css_classes,...['mobile','tablet','desktop','laptop','widescreen'].filter(x=>s['hide_'+x]==='yes').map(x=>'elementor-hidden-'+x)].filter(Boolean).join(' ')}
 function base(tag,cls,n,extra){const s=n.settings||{};return '<'+tag+' class="'+ea(cls+' elementor-element-'+n.id+' '+classes(s))+'" data-element-id="'+ea(n.id)+'" data-id="'+ea(n.id)+'"'+attr('style',style(s))+(extra||'')+'>'}
-function custom(n){const c=n.settings?.custom_css;return c?'<style>'+c.replace(/selector/g,'.elementor-element[data-element-id="'+n.id+'"]').replace(/"Plus Jakarta"/g,'"Plus Jakarta Sans"')+'</style>':''}
+function custom(n){
+ const s=n.settings||{},selector='.elementor-element[data-element-id="'+n.id+'"]';
+ const c=s.custom_css? s.custom_css.replace(/selector/g,selector).replace(/"Plus Jakarta"/g,'"Plus Jakarta Sans"'):'';
+ const maps={
+  width:'width',height:'height',min_height:'min-height',max_width:'max-width',boxed_width:'max-width',
+  padding:'padding',_padding:'padding',margin:'margin',_margin:'margin',
+  flex_direction:'flex-direction',flex_justify_content:'justify-content',flex_align_items:'align-items',
+  flex_align_content:'align-content',flex_wrap:'flex-wrap',flex_gap:'gap',
+  background_color:'background-color',background_image:'background-image',background_position:'background-position',
+  background_size:'background-size',background_repeat:'background-repeat',background_attachment:'background-attachment',
+  background_gradient_angle:'--responsive-gradient-angle',background_color_b_stop:'--responsive-gradient-stop',
+  border_radius:'border-radius',border_width:'border-width',border_color:'border-color',z_index:'z-index',
+  typography_font_size:'font-size',typography_line_height:'line-height',typography_letter_spacing:'letter-spacing',
+  typography_font_weight:'font-weight',align:'text-align'
+ };
+ const val=(key,v)=>{
+  if(v==null||v==='')return '';
+  if(key==='background_image')return v.url?'url("'+v.url+'")':'';
+  if(key==='padding'||key==='_padding'||key==='margin'||key==='_margin'||key==='border_radius'||key==='border_width')return sides(v);
+  if(key==='background_gradient_angle'||key==='background_color_b_stop')return v.size!=null?String(v.size)+(v.unit||'deg'):'';
+  return unit(v);
+ };
+ const breakpoints=[['mobile','max-width:767px'],['tablet','min-width:768px) and (max-width:1024px'],['laptop','min-width:1025px) and (max-width:1440px'],['widescreen','min-width:1441px']];
+ let responsive='';
+ for(const [suffix,query] of breakpoints){
+  const declarations=[];
+  for(const [key,prop] of Object.entries(maps)){
+   const raw=s[key+'_'+suffix];
+   const value=val(key,raw);
+   if(value)declarations.push(prop+':'+value+' !important');
+  }
+  if(declarations.length)responsive+='@media ('+query+(query.includes(')')?'':'')+' ){'+selector+'{'+declarations.join(';')+'}}';
+ }
+ return c||responsive?'<style>'+c+responsive+'</style>':'';
+}
 function bgvideo(s){return s.background_background==='video'&&s.background_video_link?'<video class="elementor-background-video-container" src="'+ea(s.background_video_link)+'" autoplay muted loop playsinline aria-hidden="true"></video>':''}
 function render(n){
  if(!n)return '';
