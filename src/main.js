@@ -380,8 +380,8 @@ function renderCarousel(node) {
   });
   const duration = Number(s.speed || s.autoplay_speed || 45000);
   cssVar(el, '--carousel-duration', Math.max(12, duration / 1000) + 's');
-  const spacing = s.image_spacing_custom || s.image_spacing_custom_mobile;
-  if (spacing) cssVar(el, '--carousel-gap', unit(spacing));
+  if (s.image_spacing_custom) cssVar(el, '--carousel-gap', unit(s.image_spacing_custom));
+  if (s.image_spacing_custom_mobile) cssVar(el, '--e-mobile-carousel-gap', unit(s.image_spacing_custom_mobile));
   if (s.pause_on_hover === 'yes') el.classList.add('pause-on-hover');
   if (s.direction === 'rtl') track.classList.add('carousel-reverse');
   el.append(track);
