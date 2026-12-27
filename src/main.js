@@ -270,6 +270,11 @@ function renderHeading(node) {
   heading.innerHTML = s.title || '';
   if (s.title_color) heading.style.color = s.title_color;
   applyTypography(s, heading);
+  for (const [suffix, media] of [['_widescreen','wide'],['_laptop','laptop'],['_tablet','tablet'],['_mobile','mobile']]) {
+    if (s['typography_font_size' + suffix]) cssVar(heading, '--e-' + media + '-font-size', unit(s['typography_font_size' + suffix]));
+    if (s['typography_line_height' + suffix]) cssVar(heading, '--e-' + media + '-line-height', unit(s['typography_line_height' + suffix]));
+    if (s['typography_letter_spacing' + suffix]) cssVar(heading, '--e-' + media + '-letter-spacing', unit(s['typography_letter_spacing' + suffix]));
+  }
   el.append(heading);
   return el;
 }
@@ -433,7 +438,7 @@ function renderHtmlWidget(node) {
   return el;
 }
 function render(node) {
-  if (!node || node.settings?.hide_desktop === 'yes') return null;
+  if (!node) return null;
   if (node.elType === 'container') return renderContainer(node);
   const type = node.widgetType;
   const renderers = {
