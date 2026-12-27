@@ -53,6 +53,7 @@ body::-webkit-scrollbar{width:12px}
 body::-webkit-scrollbar-track{background:#000}
 body::-webkit-scrollbar-thumb{background:#fff;border:3px solid #000;border-radius:20px}
 @media(min-width:1441px){
+ .elementor-hidden-widescreen{display:none!important}
  [style*="--e-wide-width"]{width:var(--e-wide-width)!important}
  [style*="--e-wide-max-width"]{max-width:var(--e-wide-max-width)!important}
  [style*="--e-wide-min-height"]{min-height:var(--e-wide-min-height)!important}
@@ -68,6 +69,7 @@ body::-webkit-scrollbar-thumb{background:#fff;border:3px solid #000;border-radiu
  [style*="--e-wide-letter-spacing"]{letter-spacing:var(--e-wide-letter-spacing)!important}
 }
 @media(min-width:1025px) and (max-width:1440px){
+ .elementor-hidden-desktop,.elementor-hidden-laptop{display:none!important}
  [style*="--e-laptop-width"]{width:var(--e-laptop-width)!important}
  [style*="--e-laptop-max-width"]{max-width:var(--e-laptop-max-width)!important}
  [style*="--e-laptop-min-height"]{min-height:var(--e-laptop-min-height)!important}
@@ -83,6 +85,7 @@ body::-webkit-scrollbar-thumb{background:#fff;border:3px solid #000;border-radiu
  [style*="--e-laptop-letter-spacing"]{letter-spacing:var(--e-laptop-letter-spacing)!important}
 }
 @media(min-width:768px) and (max-width:1024px){
+ .elementor-hidden-desktop{display:none!important}
  [style*="--e-tablet-width"]{width:var(--e-tablet-width)!important}
  [style*="--e-tablet-max-width"]{max-width:var(--e-tablet-max-width)!important}
  [style*="--e-tablet-min-height"]{min-height:var(--e-tablet-min-height)!important}
