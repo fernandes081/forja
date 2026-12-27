@@ -378,18 +378,31 @@ function renderCarousel(node) {
 }
 function renderAccordion(node) {
   const s = node.settings || {};
-  const el = make('div', 'elementor-element elementor-widget elementor-widget-nested-accordion', node);
-  const tabs = s.tabs || s.items || [];
-  tabs.forEach((item, index) => {
+  const el = make('div', 'elementor-element elementor-widget elementor-widget-nested-accordion e-n-accordion', node);
+  const items = s.items || s.tabs || [];
+  const panels = node.elements || [];
+  items.forEach((item, index) => {
     const details = document.createElement('details');
     details.className = 'e-n-accordion-item';
-    if (index === 0 && s.default_state === 'expanded') details.open = true;
+    if (index === 0 && (s.default_state === 'expanded' || s.default_state === 'open')) details.open = true;
     const summary = document.createElement('summary');
     summary.className = 'e-n-accordion-item-title';
-    summary.innerHTML = item.tab_title || item.title || 'Detalhes';
+    summary.innerHTML = item.item_title || item.tab_title || item.title || 'Detalhes';
+    const icon = document.createElement('span');
+    icon.className = 'e-n-accordion-item-title-icon';
+    icon.innerHTML = '<span><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>';
+    summary.append(icon);
     const body = document.createElement('div');
     body.className = 'e-n-accordion-item-content';
-    body.innerHTML = item.tab_content || item.content || '';
+    const panel = panels[index];
+    if (panel) {
+      (panel.elements || []).forEach(child => {
+        const rendered = render(child);
+        if (rendered) body.append(rendered);
+      });
+    } else {
+      body.innerHTML = item.tab_content || item.content || '';
+    }
     details.append(summary, body);
     el.append(details);
   });
