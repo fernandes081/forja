@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-const data = JSON.parse(fs.readFileSync('LP FORJA.json','utf8'));
+const data = JSON.parse(fs.readFileSync('LP - Gabriel.json','utf8'));
 const scripts=[];
 const esc=v=>String(v??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const ea=v=>esc(v).replace(/"/g,'&quot;');
